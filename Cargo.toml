@@ -18,6 +18,7 @@ name = "vdir"
 path = "src/main.rs"
 
 [dependencies]
+sigmaos-ls = { path = "../SigmaOS-ls" }
 
 [dev-dependencies]
 pretty_assertions = "1.4"
