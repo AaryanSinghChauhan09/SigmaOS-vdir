@@ -18,7 +18,7 @@ name = "vdir"
 path = "src/main.rs"
 
 [dependencies]
-sigmaos-ls = { path = "../SigmaOS-ls" }
+sigmaos-ls = { git = "https://github.com/AaryanSinghChauhan09/SigmaOS-ls.git", rev = "2e5184d3697ce6becd33a29d877d73608336d8a9" }
 
 [dev-dependencies]
 pretty_assertions = "1.4"

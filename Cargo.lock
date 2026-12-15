@@ -234,6 +234,7 @@ checksum = "f8fadd59c855ef2080decdef8ff161eb6661b86933c9d82e5ba29dc602a55aba"
 [[package]]
 name = "sigmaos-ls"
 version = "0.1.0"
+source = "git+https://github.com/AaryanSinghChauhan09/SigmaOS-ls.git?rev=2e5184d3697ce6becd33a29d877d73608336d8a9#2e5184d3697ce6becd33a29d877d73608336d8a9"
 dependencies = [
  "chrono",
  "rustix",
