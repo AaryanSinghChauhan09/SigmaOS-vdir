@@ -23,3 +23,7 @@ cargo fmt --check
 ## Component notes
 
 - vdir(1)-compatible directory listing (ls -l -b variant)
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-vdir-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
