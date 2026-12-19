@@ -1,6 +1,6 @@
 ---
 name: sigmaos-vdir-maintenance
-description: Maintain SigmaOS-vdir (system): vdir(1)-compatible directory listing (ls -l -b variant)
+description: "Maintain SigmaOS-vdir (system): vdir(1)-compatible directory listing (ls -l -b variant)"
 ---
 
 # SigmaOS-vdir Maintenance & Parity Skill
