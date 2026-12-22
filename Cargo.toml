@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2021"
 rust-version = "1.75"
 authors = ["SigmaOS Contributors"]
-description = "SigmaOS vdir — list directory contents"
+description = "vdir(1)-compatible directory listing (ls -l -b variant)"
 license = "GPL-3.0-or-later"
 publish = false
 
