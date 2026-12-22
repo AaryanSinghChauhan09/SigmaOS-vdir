@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  vdir
+- Provides:  `vdir`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
